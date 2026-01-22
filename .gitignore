@@ -1,13 +1,20 @@
+Python virtual environment
 
-# Python virtual environment
 .venv/
 
-# Python cache
-__pycache__/
+Python cache
+
+pycache/
 *.pyc
 
-# Generated results
+Generated results
+
 results/
 
-# macOS
+IDE / PyCharm
+
+.idea/
+
+macOS
+
 .DS_Store
